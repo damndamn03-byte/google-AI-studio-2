@@ -1,0 +1,6 @@
+{
+  "name": "PDF Catalyst",
+  "description": "Batch process PDF files to separate scanned and digital pages into separate files with an elegant dark interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
